@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002Fadmin\u002Fcontent\u002F[module]","\u002Fadmin\u002Fcontent\u002F[module]\u002F[id]","\u002Fadmin\u002Fcontent\u002F[module]\u002F[id]\u002Fpreview","\u002Fadmin\u002Fcontent\u002F[module]\u002Fnew","\u002Fpublications\u002F[slug]","\u002Fresearch\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
